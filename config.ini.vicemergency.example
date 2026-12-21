@@ -1,0 +1,15 @@
+; Merge into your existing config.ini. Do not duplicate existing sections.
+
+[Channels]
+monitor_channels = #alert
+respond_to_dms = false
+flood_scopes = #alert
+outgoing_flood_scope_override = #alert
+
+[VicEmergency]
+enabled = true
+poll_interval_seconds = 120
+transmit_interval_seconds = 60
+feed_url = https://emergency.vic.gov.au/public/events-geojson.json
+alert_channel = #alert
+meshcore_region = gippsland
